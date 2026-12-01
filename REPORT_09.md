@@ -18,7 +18,7 @@
 
 ## 空白入力を防ぐコードと確認結果
 
-### 実装したコード（`src/App.tsx` の `handleSubmit`）
+### 実装したコード（`src/App.tsx`）
 ```tsx
 function handleSubmit(event: SubmitEvent<HTMLFormElement>) {
   event.preventDefault();
